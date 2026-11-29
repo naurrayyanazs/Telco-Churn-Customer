@@ -1,0 +1,4 @@
+Cluster,Customer_Count,Avg_Tenure,Avg_MonthlyCharges,Avg_TotalCharges,Churn_Rate,gender,SeniorCitizen,Partner,Dependents,PhoneService,MultipleLines,InternetService,OnlineSecurity,OnlineBackup,DeviceProtection,TechSupport,StreamingTV,StreamingMovies,Contract,PaperlessBilling,PaymentMethod
+0,3355,16.68,68.74,1140.21,43.1,Male,No,No,No,Yes,No,Fiber optic,No,No,No,No,No,No,Month-to-month,Yes,Electronic check
+1,2139,58.23,89.95,5229.23,14.45,Female,No,Yes,No,Yes,Yes,Fiber optic,Yes,Yes,Yes,Yes,Yes,Yes,Two year,Yes,Bank transfer (automatic)
+2,1549,30.65,21.37,674.9,7.36,Male,No,No,No,Yes,No,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Two year,No,Mailed check

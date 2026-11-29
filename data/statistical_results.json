@@ -1,0 +1,8 @@
+{
+    "chi_square": 924.7336959171843,
+    "p_value": 1.5726399958716228e-201,
+    "degrees_of_freedom": 2,
+    "cramers_v": 0.3623510276015739,
+    "minimum_expected_frequency": 411.0579298594349,
+    "expected_frequency_below_5": 0
+}
